@@ -92,7 +92,7 @@ Every lead the code cannot trust goes to `output/lesson2_review_queue.csv` with 
 1. [What a language model actually does](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does)
 2. Prompts and structured output (JSON schemas, validation, retries) for classifying inbound leads (this lesson)
 3. [Tools and function calling (read-only CRM lookup)](https://github.com/rubianaseem/ai-foundations-for-gtm-03-tools-function-calling)
-4. Embeddings and retrieval (similar accounts, past deals, RAG over a playbook) (coming next)
+4. [Embeddings and retrieval (similar accounts, past deals, RAG over a playbook)](https://github.com/rubianaseem/ai-foundations-for-gtm-04-embeddings-retrieval)
 5. Agents and loops (plan, act, observe, stop conditions) on lead routing (coming soon)
 6. Evals for beginners (gold set, baseline, held-out, why a number can lie) (coming soon)
 7. Guardrails and human approval (fail closed, approval bound to a hash, prompt injection in CRM notes) (coming soon)
