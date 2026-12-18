@@ -96,7 +96,7 @@ Every lead the code cannot trust goes to `output/lesson2_review_queue.csv` with 
 5. [Agents and loops (plan, act, observe, stop conditions) on lead routing](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops)
 6. [Evals for beginners (gold set, baseline, held-out, why a number can lie)](https://github.com/rubianaseem/ai-foundations-for-gtm-06-evals-for-beginners)
 7. [Guardrails and human approval (fail closed, approval bound to a hash, prompt injection in CRM notes)](https://github.com/rubianaseem/ai-foundations-for-gtm-07-guardrails-human-approval)
-8. MCP for GTM (coming soon)
+8. [MCP for GTM](https://github.com/rubianaseem/ai-foundations-for-gtm-08-mcp-for-gtm)
 
 Previous lesson: [1, What a language model actually does](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does). Next lesson: [3, Tools and function calling](https://github.com/rubianaseem/ai-foundations-for-gtm-03-tools-function-calling).
 
